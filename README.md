@@ -44,9 +44,8 @@ Jupyter Notebook: Interactive analysis environment
 Dependencies:
 
 pip install pandas matplotlib seaborn plotly squarify xlrd openpyxl nbformat ipykernel
-Run the Jupyter notebook:
 
-jupyter notebook "EDA analysis of sales performance.ipynb"
+
 
 Dataset Information
 
